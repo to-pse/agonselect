@@ -1,0 +1,8 @@
+# Copy to /mos/agonselect.cfg only to override the defaults.
+# Use an absolute path, e.g. /games/agonoids.bin.
+agonoids.path=/agonoids.bin
+agonoids.args=
+agonzone.path=/agonzone.bin
+agonzone.args=
+# Example: override the aspect ratio for AGONZONE only.
+# agonzone.args=--aspect=16:9
